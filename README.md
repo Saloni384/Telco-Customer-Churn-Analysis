@@ -1,1 +1,1 @@
-# Telco-Customer-Churn-Analysis---Power-BI
+# Projects-PowerBI-Tableau
